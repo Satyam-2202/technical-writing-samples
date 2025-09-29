@@ -12,3 +12,9 @@ Welcome! This repository contains sample documents demonstrating my skills in te
 - **Release Notes** – Example release communications
 
 ## 📘 Formats
+
+Documents are written in Markdown (`.md`) and PDF formats.
+
+---
+
+Thanks for visiting!
